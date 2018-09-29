@@ -1,0 +1,7 @@
+# Estructuras de Datos Desarrolladas
+
+## Lista Enlazada:
+Se implementa una clase lista enlazada, dentro de la cual se define una estructura Nodo respectiva para almacenar las direcciones de los MPointers conocidos; además, dentro de esta estructura Nodo se establece un atributo del mismo tipo llamado siguiente, donde se almacena la referencia al siguiente nodo de la lista. Esto con el fin de facilitar la inserción, la busqueda, y la eliminación de MPointers según se desee el desarrollador. Se define esta estructura gracias a poseer un almacenamiento dinámico de información, en el cual se puede insertar y borrar a gusto elementos sin preocuparse de poseer un límite determinado.
+
+## Lista Doblemente Enlazada:
+Se desarrolla una clase respectiva para la lista doblemente enlazada, y dentro de esta, una estructura Nodo que además de almacenar Mpointers, almacena una referencia al siguiente y al anterior nodo, esto facilita el recorrido de la lista, ya que no limita una única dirección de movimiento. El propósito de esta lista es poder establecer los algoritmos de ordenamiento QuickSort, BubbleSort e InsertionSort de una forma mas eficiente, ya que se pueden realizar intercambios en ambas direcciones, facilitando así el swap de los elementos desordenados.
