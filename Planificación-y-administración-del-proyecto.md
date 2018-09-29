@@ -105,3 +105,7 @@
 * Yo como usuario quiero probar la funcionalidad de MPointer.
 * Yo como programador quiero que el servidor utilice un mapa de memoria para encontrar un espacio en el heap.
 * Yo como usuario quiero que el servidor pase la cantidad de bytes que debe reservar.
+
+
+***
+
