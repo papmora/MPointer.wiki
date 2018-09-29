@@ -108,7 +108,10 @@
 
 
 ***
-# Plan de iteraciones.
+# Plan de iteraciones:
+![](https://github.com/papmora/MPointer/blob/master/WhatsApp%20Image%202018-09-28%20at%2023.39.36.jpeg)
+
+
 
 
 ***
